@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Idien Bahran</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Navbar -->
+    <header class="fixed top-0 left-0 w-full bg-white border-b shadow z-50">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <h1 class="text-xl font-bold text-blue-600">Idien Bahran</h1>
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex space-x-6">
+          <a href="#about" class="hover:text-blue-600">About</a>
+          <a href="#projects" class="hover:text-blue-600">Projects</a>
+          <a href="#contact" class="hover:text-blue-600">Contact</a>
+        </nav>
+
+        <!-- Hamburger Button (Mobile) -->
+        <button id="menu-btn" class="md:hidden focus:outline-none">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none"
+            viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <nav id="menu" class="hidden md:hidden bg-white border-t shadow px-6 py-4 space-y-3">
+        <a href="#about" class="block hover:text-blue-600">About</a>
+        <a href="#projects" class="block hover:text-blue-600">Projects</a>
+        <a href="#contact" class="block hover:text-blue-600">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-28 text-center px-6 py-20 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+      <h2 class="text-4xl font-bold mb-4">Halo, Saya Idien Bahran 👋</h2>
+      <p class="max-w-2xl mx-auto text-lg">
+        Mahasiswa Universitas Ahmad Dahlan Prodi Sistem Informasi. 
+        Saya tertarik dengan dunia teknologi web, desain antarmuka, dan pengembangan sistem informasi modern.
+      </p>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="px-6 py-16 flex flex-col md:flex-row items-center gap-10 max-w-6xl mx-auto">
+      <img src="prak 2 tekweb/WhatsApp Image 2025-10-08 at 13.24.16_65437626.jpg" alt="Foto Profil" class="w-48 h-48 md:w-64 md:h-64 rounded-full shadow-md object-cover" />
+      <div>
+        <h3 class="text-3xl font-semibold mb-3">Tentang Saya</h3>
+        <p class="text-gray-600 leading-relaxed">
+          Saya seorang mahasiswa yang berfokus mempelajari bagaimana sistem informasi dapat membantu organisasi dalam mengambil keputusan yang lebih baik.
+          Saya suka membuat tampilan web yang bersih, responsif, dan mudah digunakan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="px-6 py-16 bg-gray-100">
+      <h2 class="text-2xl font-bold text-center mb-10">Project Saya</h2>
+      <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+        <!-- Project 1 -->
+        <article class="bg-white rounded-2xl shadow hover:shadow-lg transition p-4">
+          <img src="foto profil.svg" alt="Project 1" class="rounded mb-3" />
+          <h3 class="text-lg font-semibold">Website Profil Pribadi</h3>
+          <p class="text-gray-600 mb-3">Membangun website sederhana untuk menampilkan biodata, keterampilan, dan portofolio.</p>
+          <a href="file:///D:/TUGAS%20PRAKTIKUM%20TEKWEB/prak%20tekweb%20p5%20elearning/prak%202%20tekweb/index.html" class="block w-full text-center bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Lihat</a>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="bg-white rounded-2xl shadow hover:shadow-lg transition p-4">
+          <img src="do to list.svg" alt="Project 2" class="rounded mb-3" />
+          <h3 class="text-lg font-semibold">Aplikasi To-Do List</h3>
+          <p class="text-gray-600 mb-3">Aplikasi sederhana berbasis web untuk mencatat dan mengatur tugas harian.</p>
+          <a href="file:///D:/TUGAS%20PRAKTIKUM%20TEKWEB/prak%20tekweb%20p5%20elearning/To-Do-list/index.html" class="block w-full text-center bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Lihat</a>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="bg-white rounded-2xl shadow hover:shadow-lg transition p-4">
+          <img src="si.svg" alt="Project 3" class="rounded mb-3" />
+          <h3 class="text-lg font-semibold">Dashboard Sistem Informasi</h3>
+          <p class="text-gray-600 mb-3">Dashboard interaktif untuk menampilkan data akademik menggunakan grafik dan tabel.</p>
+          <a href="#" class="block w-full text-center bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Lihat</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="px-6 py-16 text-center max-w-4xl mx-auto">
+      <h2 class="text-2xl font-bold mb-4">Kontak Saya</h2>
+      <div class="flex flex-col md:flex-row justify-center gap-8">
+        <div>
+          <div class="bg-blue-100 text-blue-600 p-4 rounded-full w-12 h-12 mx-auto mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mx-auto" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" d="M16 12H8m8 0a4 4 0 11-8 0 4 4 0 018 0z" />
+            </svg>
+          </div>
+          <p>Email:<br><a href="mailto:idienbahran@gmail.com" class="text-blue-600 hover:underline">idienbahran@gmail.com</a></p>
+        </div>
+        <div>
+          <div class="bg-blue-100 text-blue-600 p-4 rounded-full w-12 h-12 mx-auto mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mx-auto" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-9 13h3a2 2 0 002-2v-5a2 2 0 012-2h1" />
+            </svg>
+          </div>
+          <p>WhatsApp:<br><a href="#" class="text-blue-600 hover:underline">085150943164</a></p>
+        </div>
+        <div>
+          <div class="bg-blue-100 text-blue-600 p-4 rounded-full w-12 h-12 mx-auto mb-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 mx-auto" fill="none"
+              viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                stroke-width="2" d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+            </svg>
+          </div>
+          <p>Yogyakarta, Indonesia</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 text-center py-6">
+      © 2025 Idien Bahran. All rights reserved.
+    </footer>
+
+    <!-- JS: Hamburger Menu -->
+    <script>
+      const btn = document.getElementById('menu-btn');
+      const menu = document.getElementById('menu');
+      btn.addEventListener('click', () => {
+        menu.classList.toggle('hidden');
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdienBahran - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <div class="container">
+        <div class="profile-pic-container">
+            <img src="WhatsApp Image 2025-10-08 at 13.24.16_65437626.jpg" alt="Foto Profil Jose" class="profile-pic">
+            
+            <div id="theme-controls" style="margin-top: 15px;">
+                <select id="colorSelect">
+                    <option value="">Pilih Warna Background</option>
+                    <option value="#007BFF">Biru</option>
+                    <option value="#DC3545">Merah</option>
+                    <option value="#FF69B4">Pink</option>
+                    <option value="#befd03">Default (Hijau)</option>
+                </select>
+                <button id="darkModeToggle">Dark Mode</button>
+            </div>
+            </div>
+
+        <div class="card">
+            <h2 class="card-title">About Me</h2>
+            <p>Halo! Saya <strong>Idien Bahran</strong> adalah mahasiswa aktif di Jurusan Sistem Informasi (SI) yang berfokus pada integrasi antara teknologi informasi dan kebutuhan bisnis.</p>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title project-title">Projects</h2>
+            
+            <div id="crud-controls">
+                <h4>Kelola Proyek (Admin Mode)</h4>
+                <form id="projectForm">
+                    <input type="hidden" id="projectId">
+                    <input type="text" id="projectTitle" placeholder="Judul Proyek" required>
+                    <textarea id="projectDesc" placeholder="Deskripsi Proyek" required></textarea>
+                    <button type="submit">Simpan Proyek</button>
+                    <button type="button" id="cancelEdit" style="display: none;">Batal</button>
+                </form>
+            </div>
+            <div id="projectsList">
+                </div>
+        </div>
+
+        <div class="card">
+            <h2 class="card-title">Contact</h2>
+            <div class="contact-details">
+                <p>Email Kampus: <strong>240016016@webmail.uad.ac.id</strong></p>
+                <p>Email Pribadi: <strong>idienbahran7@gmail.com</strong></p>
+                <p>Instagram: <strong>@ranien.xyz</strong></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script> 
+</body>
+</html>

@@ -1,0 +1,282 @@
+/* Pengaturan dasar dan font */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #000000; /* Warna latar belakang ringan */
+    margin: 0;
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+    transition: background-color 0.3s; /* Transisi untuk Dark Mode */
+}
+
+/* Container utama untuk membatasi lebar konten */
+.container {
+    width: 100%;
+    max-width: 650px; /* Lebar maksimum sesuai estimasi tampilan gambar */
+    padding: 0 15px;
+}
+
+/* Styling untuk foto profil */
+.profile-pic-container {
+    text-align: center;
+    margin-bottom: 30px;
+
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Membuat gambar menjadi lingkaran */
+    object-fit: cover;
+    border: 4px solid #ffffff; /* Border putih tipis di sekeliling foto */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); /* Bayangan lembut */
+}
+
+/* Styling untuk kartu (card) */
+.card {
+    background-color: #ffffff; /* Latar belakang putih */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Bayangan kartu yang lebih tegas */
+    padding: 25px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #333;
+    transition: background-color 0.3s, box-shadow 0.3s; /* Transisi untuk Dark Mode */
+}
+
+/* Styling untuk judul setiap kartu */
+.card-title {
+    font-size: 1.3em;
+    font-weight: 600;
+    color: #000000; /* Warna hijau untuk judul */
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    /* Efek garis bawah tipis seperti pada gambar */    
+    border-left: 5px solid #000000;
+    padding-left: 10px;
+}
+
+/* Menghilangkan border-left untuk Contact dan About Me */
+.card:not(:nth-child(3)) .card-title {
+    border-left: none;
+    padding-left: 0;
+    color: #333; /* Mengubah warna judul kembali hitam/abu-abu gelap */
+    padding-bottom: 0;
+    margin-bottom: 15px;
+}
+
+/* Styling khusus untuk bagian Projects (item di dalam kartu) */
+.project-item {
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #eee;
+    padding-bottom: 15px;
+}
+
+.project-item:last-child {
+    margin-bottom: 0;
+    border-bottom: none; 
+}
+
+.project-item p {
+    margin: 0;
+    font-size: 0.95em;
+}
+
+/* Styling khusus untuk detail kontak */
+.contact-details p {
+    margin: 5px 0;
+    font-size: 0.95em;
+}
+
+.contact-details strong {
+    color: #000000; /* Warna hijau */
+    font-weight: 400; 
+}
+
+/* ======================================= */
+/* ====== CSS UNTUK FITUR CRUD BARU ====== */
+/* ======================================= */
+
+/* Container kontrol admin */
+#crud-controls {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 25px !important;
+    background-color: #f7f7f7;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+#crud-controls h4 {
+    margin-top: 0;
+    color: #090c09;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 8px;
+    margin-bottom: 15px;
+    transition: border-color 0.3s;
+}
+
+/* Input Form Project */
+#projectForm input[type="text"],
+#projectForm textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    font-size: 1em;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+#projectForm textarea {
+    resize: vertical; 
+    min-height: 80px;
+}
+
+/* Tombol Simpan/Batal */
+#projectForm button[type="submit"] {
+    background-color: #ff0202; 
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+#projectForm button[type="submit"]:hover {
+    background-color: #ffffff; 
+}
+
+#cancelEdit {
+    background-color: #6c757d !important; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+    margin-left: 10px;
+}
+
+#cancelEdit:hover {
+    background-color: #5a6268 !important;
+}
+
+/* Styling Tombol Edit dan Hapus di dalam item proyek */
+.project-item button {
+    font-size: 0.8em;
+    padding: 4px 8px;
+    margin-top: 8px;
+    border-radius: 3px;
+    font-weight: 500;
+    transition: opacity 0.2s;
+    cursor: pointer;
+}
+
+.project-item button:hover {
+    opacity: 0.8;
+}
+
+/* Tombol Edit */
+.project-item button:nth-child(1) { 
+    background-color: #ff9900; 
+    color: white;
+    border: none;
+}
+
+/* Tombol Hapus */
+.project-item button:nth-child(2) { 
+    background-color: #dc3545; 
+    color: white;
+    border: none;
+}
+
+/* Kontrol Tema */
+#theme-controls button {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Gaya untuk Dropdown Warna */
+#colorSelect {
+    padding: 8px 12px;
+    background-color: #f0f0f0; /* Latar belakang abu-abu terang */
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 10px;
+    font-size: 0.9em;
+    box-sizing: border-box;
+}
+
+/* Penyesuaian Tombol Dark Mode agar sesuai dengan dropdown */
+#darkModeToggle {
+    padding: 8px 12px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    box-sizing: border-box;
+}
+
+
+/* ======================================= */
+/* ====== DARK MODE STYLING ====== */
+/* ======================================= */
+
+.dark-mode body {
+    background-color: #1e1e1e !important; 
+    color: #f0f0f0; 
+}
+
+.dark-mode .card {
+    background-color: #2c2c2c; 
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1); 
+}
+
+.dark-mode .card-title {
+    color: #fbfbfb !important; 
+}
+
+.dark-mode .card:not(:nth-child(3)) .card-title {
+    color: #f0f0f0 !important; 
+}
+
+.dark-mode #crud-controls {
+    background-color: #3a3a3a; 
+    border-color: #555;
+}
+
+.dark-mode #crud-controls h4 {
+    color: #ffffff;
+    border-bottom-color: #555;
+}
+
+.dark-mode #projectForm input[type="text"],
+.dark-mode #projectForm textarea {
+    background-color: #444;
+    color: #f0f0f0;
+    border-color: #555;
+}
+
+.dark-mode .project-item {
+    border-bottom-color: #555;
+}
+
+.dark-mode #colorSelect {
+    background-color: #444;
+    color: #f0f0f0;
+    border-color: #555;
+}
+
+.dark-mode #darkModeToggle {
+    background-color: #f0f0f0;
+    color: #2c2c2c;
+}
